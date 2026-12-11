@@ -1,0 +1,28 @@
+name: style_ts
+description: "CSS3344 Lab 04: offline StyleTS wardrobe with camera, SQLite and secure themes."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.13.7
+
+dependencies:
+  flutter:
+    sdk: flutter
+  camera: ^0.12.2
+  sqflite: ^2.4.6
+  path: ^1.9.1
+  crypto: ^3.0.8
+  flutter_secure_storage: ^11.2.0
+  sqflite_common_ffi: ^2.4.7
+  image: ^4.13.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/samples/
